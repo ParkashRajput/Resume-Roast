@@ -1,0 +1,25 @@
+/* app/globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+@keyframes draw-score-circle {
+  from {
+    stroke-dashoffset: 276;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.score-ring {
+  stroke-dasharray: 276;
+  stroke-dashoffset: 276;
+  animation: draw-score-circle 1s ease-out forwards;
+  animation-delay: 150ms;
+}
