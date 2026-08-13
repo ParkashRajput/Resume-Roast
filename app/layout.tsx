@@ -2,7 +2,7 @@
 import type { Metadata } from "next";
 import { Poppins, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
-import {Analytics} from "@vercel/analytics/react";
+import { Analytics } from "@vercel/analytics/next";
 import Providers from "@/components/Providers";
 import Header from "@/components/Header";
 import SplashGate from "@/components/SplashGate";
@@ -46,8 +46,8 @@ export default function RootLayout({
             </Providers>
           </ToastProvider>
         </SplashGate>
+        <Analytics />
       </body>
-      <Analytics />
     </html>
   );
 }
